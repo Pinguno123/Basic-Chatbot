@@ -1,0 +1,9 @@
+Flask
+nltk
+mariadb
+tensorflow
+numpy
+tensorboard
+tensorflow-estimator
+keras
+scikit-learn

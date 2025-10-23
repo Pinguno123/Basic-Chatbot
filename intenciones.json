@@ -1,0 +1,122 @@
+{
+    "intenciones": [
+        {
+            "etiqueta": "saludo",
+            "patrones": [
+                "Hola",
+                "Buenas",
+                "Que tal",
+                "Hola como estas",
+                "Hola quiero ayuda",
+                "Hola que tal",
+                "Buenos dias",
+                "Buenas tardes",
+                "Buenas noches",
+                "Buen dia",
+                "Saludos"
+            ],
+            "respuestas": [
+                "Hola! Mi nombre es Chatty, soy la asistente del restaurante. Como puedo ayudarte hoy?",
+                "Buenas! Mi nombre es Chatty, soy la asistente del restaurante. En que te puedo asistir?"
+            ]
+        },
+        {
+            "etiqueta": "despedida",
+            "patrones": [
+                "Adios",
+                "Hasta luego",
+                "Nos vemos",
+                "Salu",
+                "Gracias adios",
+                "Gracias salu",
+                "Hasta luego adios",
+                "Nos vemos adios"
+            ],
+            "respuestas": [
+                "Hasta luego! Que tengas un buen dia, espero haber sido de ayuda.",
+                "Adios, cualquier detalle estamos a la orden."
+            ]
+        },
+        {
+            "etiqueta": "agradecimiento",
+            "patrones": [
+                "Gracias",
+                "Muchas gracias",
+                "Te agradezco",
+                "Gracias por tu ayuda",
+                "Gracias por la ayuda",
+                "Me sirvio gracias"
+            ],
+            "respuestas": [
+                "De nada! Estoy aqui para ayudarte.",
+                "No hay de que, a tu servicio!"
+            ]
+        },
+        {
+            "etiqueta": "informacion_horarios",
+            "patrones": [
+                "Cuales son los horarios",
+                "Que horarios tienes",
+                "Me puedes decir los horarios",
+                "Horarios de atencion",
+                "A que hora estan abiertos",
+                "Cuando abren",
+                "Cuando cierran"
+            ],
+            "respuestas": [
+                "Nuestros horarios de atencion son de lunes a sabado de 9:00 a.m. a 10:00 p.m.",
+                "Estamos abiertos de lunes a sabado de 9:00 a.m. a 10:00 p.m.",
+                "Puedes visitarnos entre semana de 9:00 a.m. a 10:00 p.m."
+            ]
+        },
+        {
+            "etiqueta": "reserva",
+            "patrones": [
+                "Quiero reservar una mesa",
+                "Reservar mesa",
+                "Puedo hacer una reserva",
+                "La reserva seria para",
+                "Quiero reservar"
+            ],
+            "respuestas": [
+                "Claro, para cuantas personas es la reserva y en que fecha y hora?"
+            ]
+        },
+        {
+            "etiqueta": "personas",
+            "patrones": [
+                "La cantidad de personas es",
+                "Cantidad de personas",
+                "Es para personas",
+                "Las personas son"
+            ],
+            "respuestas": [
+                "Gracias por mencionarnos la cantidad de personas, en que fecha y hora?"
+            ]
+        },
+        {
+            "etiqueta": "fecha",
+            "patrones": [
+                "La fecha seria",
+                "Para la fecha",
+                "Quiero que sea la fecha",
+                "Esta disponible la fecha"
+            ],
+            "respuestas": [
+                "Gracias por mencionarnos la fecha, en que hora y para que cantidad de personas?"
+            ]
+        },
+        {
+            "etiqueta": "hora",
+            "patrones": [
+                "La hora seria",
+                "Para la hora",
+                "Quiero que sea a las",
+                "La hora seria am pm"
+            ],
+            "respuestas": [
+                "Gracias por mencionarnos la hora, en que fecha y para que cantidad de personas?"
+            ]
+        }
+    ]
+}
